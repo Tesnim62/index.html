@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Most Famous Nobel Prize Winners</title>
+<style>
+/* GENERAL STYLING */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #c1f0f6, #ffe6a7); /* vibrant gradient */
+    color: #1e293b;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 6rem 2rem;
+    background: linear-gradient(135deg, #6366f1, #facc15);
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    overflow: hidden;
+}
+header h1 {
+    font-size: 3.8rem;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateY(50px);
+    animation: slideFade 1s forwards 0.3s;
+}
+header p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.2rem;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: slideFade 1s forwards 0.6s;
+}
+
+/* ANIMATION */
+@keyframes slideFade {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* TOP 4 FEATURED CARDS */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 3rem;
+    padding: 4rem 2rem;
+}
+.featured-card {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffe680, #ffb347); /* bright vibrant gradient */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.3s ease;
+    opacity: 0;
+    transform: translateY(50px);
+}
+.featured-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+    filter: brightness(1.05);
+}
+.featured-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.featured-card:hover img {
+    transform: scale(1.05);
+}
+.featured-card div { padding: 2rem; }
+.featured-card h3 { margin: 0.5rem 0; color: #4338ca; font-size: 1.6rem; }
+.featured-card p { line-height: 1.7; color: #1e293b; }
+
+/* OTHER LAUREATES SECTION */
+.other-section { 
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #fef9f4, #ffe6cc); /* warm soft gradient */
+    border-radius: 25px;
+    margin: 2rem;
+}
+.other-section h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    color: #4338ca;
+    margin-bottom: 3rem;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: slideFade 1s forwards 0.3s;
+}
+
+/* OTHER LAUREATES CARDS */
+.other-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #ffffff, #fef3c7); /* soft gradient */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    opacity: 0;
+    transform: translateY(50px);
+}
+.other-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    filter: brightness(1.05);
+}
+.other-card img {
+    width: 50px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+.other-card img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #facc15);
+}
+.other-card-content h4 { margin: 0; color: #4338ca; font-size: 1.3rem; }
+.other-card-content span {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #f59e0b;
+}
+.other-card-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #1e293b;
+    margin-top: 0.5rem;
+}
+
+/* SHOW CLASS FOR ANIMATION */
+.show { opacity:1 !important; transform: translateY(0) !important; transition: all 0.8s ease; }
+
+/* RESPONSIVE */
+@media(max-width:600px){
+    header h1 { font-size: 2.5rem; }
+    .featured-card img { height: 220px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>Most Famous Nobel Prize Winners</h1>
+<p>
+The Nobel Prize celebrates individuals whose extraordinary achievements in science, literature, peace, and humanitarian work 
+have profoundly influenced the world. These laureates are symbols of courage, intellect, and relentless pursuit of knowledge 
+and justice, inspiring generations to dream bigger and reach further.
+</p>
+</header>
+
+<!-- TOP 4 FEATURED -->
+<section>
+<h2 class="section-title" style="text-align:center;font-size:2.8rem;color:#4338ca;margin-bottom:3rem;">Top 4 Iconic Laureates</h2>
+<div class="featured-grid">
+<div class="featured-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Albert_Einstein_Head.jpg" alt="Albert Einstein">
+<div>
+<h3>Albert Einstein</h3>
+<p><strong>German · Physics – 1921</strong><br>
+Revolutionized modern physics with the theory of relativity, reshaping our understanding of space, time, and energy. Einstein's work laid the foundation for quantum mechanics and cosmology.</p>
+</div>
+</div>
+
+<div class="featured-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson_Mandela_1994.jpg" alt="Nelson Mandela">
+<div>
+<h3>Nelson Mandela</h3>
+<p><strong>South African · Peace – 1993</strong><br>
+Led the struggle against apartheid, becoming a global symbol of reconciliation, justice, and human rights. Mandela's presidency marked the birth of a democratic South Africa.</p>
+</div>
+</div>
+
+<div class="featured-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Mother_Teresa_1.jpg" alt="Mother Teresa">
+<div>
+<h3>Mother Teresa</h3>
+<p><strong>Albanian · Peace – 1979</strong><br>
+Renowned humanitarian who dedicated her life to serving the poorest and most vulnerable in India. Her Missionaries of Charity inspired compassion and social action worldwide.</p>
+</div>
+</div>
+
+<div class="featured-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Niels_Bohr.jpg" alt="Niels Bohr">
+<div>
+<h3>Niels Bohr</h3>
+<p><strong>Danish · Physics – 1922</strong><br>
+Pioneer of atomic theory and quantum mechanics, whose work laid the foundation for modern physics. Bohr's model of the atom remains a core concept in scientific education.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- OTHER 16 LAUREATES -->
+<section class="other-section">
+<h2>Other Remarkable Nobel Prize Winners</h2>
+
+<!-- 16 Laureates -->
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>Martin Luther King Jr.</h4>
+<span>Peace – 1964</span>
+<p>American civil rights leader whose nonviolent approach helped dismantle racial segregation and inspired global movements for justice and equality.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Flag_of_Pakistan.svg" alt="Pakistan">
+<div class="other-card-content">
+<h4>Malala Yousafzai</h4>
+<span>Peace – 2014</span>
+<p>Pakistani activist for girls’ education and youngest Nobel laureate, advocating for human rights and equal access to education.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg" alt="Kenya">
+<div class="other-card-content">
+<h4>Wangari Maathai</h4>
+<span>Peace – 2004</span>
+<p>Kenyan environmentalist and political activist, linking environmental protection to sustainable development and democracy.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Colombia.svg" alt="Colombia">
+<div class="other-card-content">
+<h4>Gabriel García Márquez</h4>
+<span>Literature – 1982</span>
+<p>Colombian novelist renowned for magical realism, highlighting the cultural and social history of Latin America through storytelling.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>Toni Morrison</h4>
+<span>Literature – 1993</span>
+<p>American writer whose novels explore African American history, identity, and social justice through powerful storytelling and complex characters.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Russia.svg" alt="Russia">
+<div class="other-card-content">
+<h4>Ivan Pavlov</h4>
+<span>Medicine – 1904</span>
+<p>Russian physiologist recognized for his research on digestion and classical conditioning, foundational in behavioral science and psychology.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Germany.svg" alt="Germany">
+<div class="other-card-content">
+<h4>Werner Heisenberg</h4>
+<span>Physics – 1932</span>
+<p>German physicist and key founder of quantum mechanics, whose uncertainty principle reshaped the understanding of atomic behavior.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Flag_of_Germany.svg" alt="Germany">
+<div class="other-card-content">
+<h4>Wilhelm Röntgen</h4>
+<span>Physics – 1901</span>
+<p>German physicist credited with discovering X-rays, revolutionizing medical diagnostics worldwide and opening new research in radiation.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Flag_of_Scotland.svg" alt="Scotland">
+<div class="other-card-content">
+<h4>Alexander Fleming</h4>
+<span>Medicine – 1945</span>
+<p>Scottish physician who discovered penicillin, introducing the age of antibiotics and saving countless lives from infectious diseases.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>Barbara McClintock</h4>
+<span>Medicine – 1983</span>
+<p>American scientist who discovered mobile genetic elements, demonstrating that genes can change positions on chromosomes and impacting genetics research.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Flag_of_the_United_Kingdom.svg" alt="UK">
+<div class="other-card-content">
+<h4>Dorothy Hodgkin</h4>
+<span>Chemistry – 1964</span>
+<p>British chemist recognized for advancements in X-ray crystallography, determining the structures of crucial biochemical compounds.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>Richard Feynman</h4>
+<span>Physics – 1965</span>
+<p>American theoretical physicist who contributed to quantum electrodynamics, influencing modern particle physics and inspiring generations of scientists.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>James Watson</h4>
+<span>Medicine – 1962</span>
+<p>American molecular biologist, co-discoverer of the DNA double helix, revolutionizing biology and genetics research worldwide.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Sweden.svg" alt="Sweden">
+<div class="other-card-content">
+<h4>Svante Arrhenius</h4>
+<span>Chemistry – 1903</span>
+<p>Swedish chemist whose work on electrolytic theory and chemical kinetics laid the foundation for modern chemistry.</p>
+</div>
+</div>
+
+<div class="other-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" alt="USA">
+<div class="other-card-content">
+<h4>Linus Pauling</h4>
+<span>Chemistry & Peace – 1954 / 1962</span>
+<p>American chemist and activist, awarded for research on chemical bonds and campaigning for nuclear disarmament and global peace.</p>
+</div>
+</div>
+
+</section>
+
+<script>
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+},{ threshold: 0.2 });
+
+document.querySelectorAll('.featured-card, .other-card').forEach(el => {
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
